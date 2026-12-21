@@ -1,6 +1,6 @@
 import { expect, test } from '@playwright/test'
 
-test('counts clicks', async ({ page }) => {
+test('the built app loads and counts clicks', async ({ page }) => {
   await page.goto('/')
 
   await page.getByRole('button', { name: 'Count is 0' }).click()

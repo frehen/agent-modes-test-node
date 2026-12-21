@@ -10,7 +10,7 @@
 ## Tests
 
 - Unit tests sit next to the code as `*.test.tsx` (Vitest and Testing Library). Query by role and visible text, as a user would.
-- Browser tests are in `e2e/` (Playwright, Chromium), against the built app (`vite preview`). Add one only for a flow that needs a real browser.
+- Browser tests are in `e2e/` (Playwright, Chromium), against the built app (`vite preview`). Keep them few: one per main user flow, proving the built app works in a real browser; details belong in unit tests.
 - `npm run check` passes before every push: type check, ESLint, Vitest, Playwright.
 
 ## Commits

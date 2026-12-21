@@ -1,6 +1,6 @@
 import { render, screen } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
-import { expect, test } from 'vitest'
+import { test } from 'vitest'
 import App from './App.tsx'
 
 test('counts clicks', async () => {
@@ -8,5 +8,6 @@ test('counts clicks', async () => {
 
   await userEvent.click(screen.getByRole('button', { name: 'Count is 0' }))
 
-  expect(screen.getByRole('button', { name: 'Count is 1' })).toBeDefined()
+  // getByRole throws when no such button is shown.
+  screen.getByRole('button', { name: 'Count is 1' })
 })
