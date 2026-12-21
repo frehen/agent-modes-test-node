@@ -11,11 +11,11 @@ Node 24.21.0 (`.nvmrc`).
 ```sh
 npm ci
 npx playwright install chromium   # once, for the Playwright test
-npm run check                     # type check, ESLint, Vitest, Playwright
+npm run check                     # type check, Oxlint, Vitest, Playwright
 npm run dev                       # http://localhost:5173
 ```
 
-Turn on the commit hooks (`.githooks/`: `pre-commit` runs the type check and ESLint, `commit-msg` enforces Conventional Commits) once per clone:
+Turn on the commit hooks (`.githooks/`: `pre-commit` runs the type check and Oxlint, `commit-msg` enforces Conventional Commits) once per clone:
 
 ```sh
 git config core.hooksPath .githooks
