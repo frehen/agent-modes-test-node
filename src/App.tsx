@@ -5,7 +5,7 @@ function App() {
 
   return (
     <main>
-      <h1>Counter</h1>
+      <h1>Hello from dev-sbx</h1>
       <button type="button" onClick={() => setCount((count) => count + 1)}>
         Count is {count}
       </button>
