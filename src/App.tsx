@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { shout } from './text.ts'
+import { shout, whisper } from './text.ts'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -7,6 +7,7 @@ function App() {
   return (
     <main>
       <h1>{shout('Counter')}</h1>
+      <p>{whisper('Counter')}</p>
       <button type="button" onClick={() => setCount((count) => count + 1)}>
         Count is {count}
       </button>
