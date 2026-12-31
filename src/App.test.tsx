@@ -19,5 +19,7 @@ test('whispers the heading right below the shouted one', () => {
 
   const heading = screen.getByRole('heading', { name: 'COUNTER!' })
 
-  expect(heading.nextElementSibling?.textContent).toBe('counter...')
+  const whispered = screen.getByText('counter...')
+
+  expect(heading.nextElementSibling).toBe(whispered)
 })
