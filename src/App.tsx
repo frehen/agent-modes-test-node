@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { increment } from './counter.ts'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -6,7 +7,7 @@ function App() {
   return (
     <main>
       <h1>Counter</h1>
-      <button type="button" onClick={() => setCount((count) => count + 1)}>
+      <button type="button" onClick={() => setCount(increment)}>
         Count is {count}
       </button>
     </main>
